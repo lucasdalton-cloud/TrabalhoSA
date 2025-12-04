@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores Relacionais</title>
+    <link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+
+<header class="site-header small">
+    <h1>Operadores Relacionais</h1>
+    <a class="back-link" href="../index.html">← Voltar ao índice</a>
+</header>
+
+<main class="container">
+<article class="tema">
+
+    <section class="explicacao">
+        <h2>Explicação</h2>
+        <p>Operadores relacionais comparam valores e retornam true ou false.</p>
+
+        <ul>
+            <li><strong>&gt;</strong> — maior que</li>
+            <li><strong>&lt;</strong> — menor que</li>
+            <li><strong>&gt;=</strong> — maior ou igual</li>
+            <li><strong>&lt;=</strong> — menor ou igual</li>
+            <li><strong>==</strong> — igual (não compara tipo)</li>
+            <li><strong>===</strong> — estritamente igual (compara tipo)</li>
+            <li><strong>!=</strong> — diferente</li>
+        </ul>
+    </section>
+
+    <section class="exemplo">
+        <h2>Exemplo de Código</h2>
+
+<pre><code>let x = 7;
+let y = 3;
+
+console.log(x > y);   // true
+console.log(x === y); // false</code></pre>
+
+    </section>
+
+    <section class="exercicio">
+        <h2>Exercício Interativo</h2>
+        <p>Compare dois números:</p>
+
+        <label>A: <input type="number" id="relA"></label>
+        <label>B: <input type="number" id="relB"></label>
+
+        <button onclick="compararRel()">Comparar</button>
+
+        <p id="resultadoRel"></p>
+    </section>
+
+</article>
+</main>
+
+<footer class="site-footer">
+    <p>Guia Interativo De Operadores Relacionais</p>
+</footer>
+
+<script>
+
+function compararRel() {
+    let a = Number(document.getElementById("relA").value);
+    let b = Number(document.getElementById("relB").value);
+    let res = document.getElementById("resultadoRel");
+
+    if (isNaN(a) || isNaN(b)) {
+        res.textContent = "Insira dois números válidos.";
+        res.style.color = "white";
+        return;
+    }
+
+    if (a > b) {
+        res.textContent = `${a} é maior que ${b}`;
+        res.style.color = "lightgreen";
+    } else if (a < b) {
+        res.textContent = `${a} é menor que ${b}`;
+        res.style.color = "crimson";
+    } else {
+        res.textContent = `${a} é igual a ${b}`;
+        res.style.color = "lightblue";
+    }
+}
+</script>
+
+</body>
+</html>

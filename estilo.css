@@ -1,0 +1,115 @@
+:root {
+  --bg: #1c1e22;
+  --card: #26292e;
+  --primary: #3b3f46;
+  --text: #e2e2e2;
+  --muted: #9ca3af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  background: var(--primary);
+  color: white;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.site-header.small {
+  padding: 0.8rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.grid-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.7rem;
+}
+
+.grid-links a {
+  display: block;
+  padding: 1rem;
+  background: var(--card);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .4);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.grid-links a:hover {
+  transform: translateY(-3px);
+  background: #303339;
+}
+
+.tema {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, .4);
+}
+
+.exemplo pre {
+  background: #111418;
+  color: #d8d8d8;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow: auto;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: rgb(255, 255, 255);
+}
+
+button:hover {
+  background: #4a4e56; /* hover um pouco mais claro que o normal */
+}
+
+#btnCriarVar {
+    background-color: #474a52;
+}
+
+.site-footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.back-link {
+  color: white;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.output {
+  margin-top: 0.6rem;
+  padding: 0.6rem;
+  background: #4b5058;
+  border-radius: 6px;
+  color: #e5e5e5;
+}
+
+@media (max-width: 600px) {
+  .grid-links {
+    grid-template-columns: 1fr;
+  }
+}
